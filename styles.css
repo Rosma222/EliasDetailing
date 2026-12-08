@@ -501,7 +501,7 @@ address {
 .hero__badge {
   display: inline-flex;
   margin-bottom: var(--space-3);
-  transform: translateY(-2.5rem); /* Subir badge sin mover la imagen */
+  transform: translateY(-1.5rem); 
   padding: var(--space-2) var(--space-3);
   border: 1px solid rgba(0, 229, 255, 0.28);
   border-radius: var(--radius-full);
@@ -509,7 +509,7 @@ address {
 }
 
 .hero__title {
-  transform: translateY(-0.5rem); /* Subir título sin mover la imagen */
+  transform: translateY(-1.5rem); /* Subir título sin mover la imagen */
   font-family: var(--font-display);
   font-size: var(--font-size-hero);
   font-weight: var(--font-weight-bold);
