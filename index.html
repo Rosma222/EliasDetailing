@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- =========================================================
+       TEXTOS EDITABLES: título, descripción y nombre del negocio
+       ========================================================= -->
+  <title>ELIAS DETAILING | Lavado artesanal y detailing en Mar del Plata</title>
+  <meta
+    name="description"
+    content="Lavado artesanal y detailing para autos, motos y camionetas en Mar del Plata. Planes Básico y Premium."
+  >
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#090A0F">
+  <meta name="author" content="ELIAS DETAILING">
+  <meta name="application-name" content="ELIAS DETAILING">
+
+  <!-- SEO social. Si tenés dominio real, agregá canonical y og:url/twitter con URLs absolutas.
+       Si querés compartir hero-auto.jpg, usá una URL absoluta a ese archivo y og:image:alt. -->
+  <meta property="og:title" content="ELIAS DETAILING | Lavado artesanal y detailing">
+  <meta
+    property="og:description"
+    content="Cuidamos cada superficie con productos pH neutro y terminación de exhibición en Mar del Plata. Atención exclusiva con turno previo."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ELIAS DETAILING">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ELIAS DETAILING | Lavado artesanal y detailing">
+  <meta
+    name="twitter:description"
+    content="Servicios para autos, motos y camionetas. Reservá turno por WhatsApp en Mar del Plata."
+  >
+
+  <!-- CSS local; sin frameworks, CDN ni paso de compilación. -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JS local; defer espera a que el DOM esté listo. Sin eventos inline. -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- NÚMERO WHATSAPP EDITABLE: ver WHATSAPP_NUMBER en script.js.
+       Los href="...wa.me/5492235963210" sirven como fallback; actualizarlos
+       también si se cambia el número para conservar funcionamiento sin JS. -->
+
+  <!-- ================= HEADER / NAVEGACIÓN ================= -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <!-- IMAGEN LOGO: assets/img/logo.png
+          Para reemplazar por Magnific.com, conservá la ruta o actualizá este src
+          y el logo decorativo del footer. No uses una URL remota sin verificarla. -->
+      <a class="brand" href="#inicio" aria-label="ELIAS DETAILING - inicio">
+        <img
+          class="brand__logo"
+          src="assets/img/logo.png"
+          alt="ELIAS DETAILING"
+          width="2172"
+          height="724"
+          decoding="async"
+        >
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        data-nav-toggle
+      >
+        <!-- Icono hamburguesa estático; no requiere librería. -->
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24">
+          <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="nav-menu" aria-label="Navegación principal" data-nav-menu>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#servicios">Servicios</a></li>
+          <li><a class="site-nav__link" href="#galeria">Galería</a></li>
+          <li><a class="site-nav__link" href="#ubicacion">Ubicación</a></li>
+        </ul>
+
+        <!-- TEXTO EDITABLE: CTA del header. Enlace y mensaje se completan en script.js. -->
+        <a
+          class="button button--whatsapp nav__cta"
+          href="https://wa.me/5492233058867"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-whatsapp-general
+        >
+          Reservar turno por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO / PORTADA ================= -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <!-- TEXTO EDITABLE: badge, título, subtítulo y CTA. -->
+          <p class="eyebrow hero__badge">ATENCIÓN EXCLUSIVA CON TURNO PREVIO</p>
+
+          <h1 class="hero__title" id="hero-title">Lavado artesanal y detailing para tu vehículo</h1>
+
+          <p class="hero__subtitle">
+            Cuidamos cada superficie con productos pH neutro y terminación de exhibición en Mar del Plata.
+          </p>
+
+          <div class="hero__actions">
+            <a
+              class="button button--whatsapp"
+              href="https://wa.me/5492233058867"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-general
+            >
+              Reservar turno por WhatsApp
+            </a>
+            <a class="button button--secondary" href="#servicios">Ver servicios</a>
+          </div>
+
+          <p class="hero__note">Atención personalizada con reserva de turno.</p>
+        </div>
+
+        <div class="hero__media">
+          <!-- IMAGEN HERO: assets/img/hero-auto.jpg
+              Reemplazar el archivo o actualizar src. Si la ruta cambia, revisar
+              también las rutas sociales si están configuradas. -->
+          <img
+            src="assets/img/hero-auto.jpg"
+            alt="Auto negro con espuma activa durante un lavado artesanal"
+            width="1302"
+            height="1542"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS Y PRECIOS =================
+         Todos los textos, precios, features y mensajes de WhatsApp
+         de este catálogo se editan en SERVICES_DATA, en script.js. -->
+    <section class="section services" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Servicios y precios</p>
+          <h2 class="section__title" id="services-title">Elegí tu vehículo</h2>
+          <p class="section__lead">
+            Planes Básico y Premium para autos, motos y camionetas. Atención exclusiva con turno previo.
+          </p>
+        </header>
+
+        <div data-vehicle-tabs>
+          <div class="tabs" role="tablist" aria-label="Tipo de vehículo">
+            <!-- Pestaña por defecto: Autos. No cambiar IDs sin actualizar aria-controls. -->
+            <button
+              id="tab-autos"
+              class="tab is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-autos"
+              tabindex="0"
+              data-vehicle="autos"
+            >
+              Autos
+            </button>
+
+            <button
+              id="tab-motos"
+              class="tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-motos"
+              tabindex="-1"
+              data-vehicle="motos"
+            >
+              Motos
+            </button>
+
+            <button
+              id="tab-camionetas"
+              class="tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-camionetas"
+              tabindex="-1"
+              data-vehicle="camionetas"
+            >
+              Camionetas
+            </button>
+          </div>
+
+          <div id="panel-autos" class="tabpanel" role="tabpanel" aria-labelledby="tab-autos" data-vehicle-panel="autos">
+            <!-- script.js renderiza aquí Plan Básico y Plan Premium de Autos. -->
+          </div>
+
+          <div id="panel-motos" class="tabpanel" role="tabpanel" aria-labelledby="tab-motos" data-vehicle-panel="motos" hidden>
+            <!-- script.js renderiza aquí Plan Básico y Plan Premium de Motos. -->
+          </div>
+
+          <div id="panel-camionetas" class="tabpanel" role="tabpanel" aria-labelledby="tab-camionetas" data-vehicle-panel="camionetas" hidden>
+            <!-- script.js renderiza aquí Plan Básico y Plan Premium de Camionetas. -->
+          </div>
+
+          <p class="sr-only" aria-live="polite" data-vehicle-status></p>
+        </div>
+
+        <p class="services-note">
+          Los precios son de referencia y pueden variar. Trabajamos con turno previo.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA E INSTAGRAM ================= -->
+    <section class="section gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Galería y comunidad</p>
+          <h2 class="section__title" id="gallery-title">Resultados de trabajos realizados</h2>
+          <p class="section__lead">Conocé más trabajos y novedades en nuestro perfil oficial.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <!-- ================= IMÁGENES GALERÍA =================
+               6 placeholders, sin rutas <img src> rotas.
+               Para activar una imagen real, reemplazá el div placeholder por:
+
+               <img
+                 src="assets/img/galeria-auto-1.webp"
+                 alt="Descripción real del trabajo mostrado"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+
+               Sugerencias para archivos descargados de magnific.com:
+               assets/img/galeria-auto-1.webp
+               assets/img/galeria-auto-2.webp
+               assets/img/galeria-moto.webp
+               assets/img/galeria-camioneta.webp
+               assets/img/galeria-interior.webp
+               assets/img/galeria-detalle.webp
+               Verificá licencia, alt, width, height y peso antes de publicar. -->
+
+          <figure class="gallery-card">
+            <img
+                 src="assets/img/auto_exterior.png"
+                 alt="Lavado auto exterior"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+            <figcaption class="gallery-card__caption">Autos — trabajo exterior</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+                 src="assets/img/auto_interior.jpg"
+                 alt="Lavado auto interior"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+            <figcaption class="gallery-card__caption">Autos — limpieza completa</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+                 src="assets/img/moto.jpeg"
+                 alt="Lavado moto"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+            <figcaption class="gallery-card__caption">Motos — detalle</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+                 src="assets/img/lavado_motor.png"
+                 alt="Lavado motor"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+            <figcaption class="gallery-card__caption">Motores — lavado completo</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+                 src="assets/img/lavado_motor_despues.jpg"
+                 alt="Limpieza motor después"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+            <figcaption class="gallery-card__caption">Motores — después de la limpieza</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+                 src="assets/img/camioneta.png"
+                 alt="Lavado camioneta"
+                 width="1200"
+                 height="900"
+                 loading="lazy"
+                 decoding="async"
+               >
+            <figcaption class="gallery-card__caption">Camionetas — terminación de exhibición</figcaption>
+          </figure>
+        </div>
+
+        <a
+          class="button button--instagram gallery-cta"
+          href="https://www.instagram.com/elia.sdetailing"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-instagram-link
+        >
+          Seguinos en Instagram para ver más resultados y trabajos
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= UBICACIÓN Y CONTACTO / FOOTER ================= -->
+  <footer class="site-footer" id="ubicacion" aria-labelledby="location-title">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <!-- Logo decorativo: el nombre accesible del negocio sigue presente en h2. -->
+        <img src="assets/img/logo.png" alt="" width="2172" height="724" loading="lazy" decoding="async">
+        <h2 class="footer-title" id="location-title">ELIAS DETAILING</h2>
+        <p>Lavado artesanal y detallado para vehículos.</p>
+        <p>Atención personalizada con reserva de turno.</p>
+      </div>
+
+      <div class="location">
+        <h3>Ubicación</h3>
+        <!-- TEXTO EDITABLE: dirección y modalidad. No agregar horarios fijos. -->
+        <address class="address">
+          Wilde 2830 (entre Castelli y Garay), Mar del Plata.<br>
+          Buenos Aires, Argentina.
+        </address>
+
+        <div class="contact-actions">
+          <a
+            class="button button--whatsapp"
+            href="https://wa.me/5492233058867"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-whatsapp-general
+          >
+            Reservar turno por WhatsApp
+          </a>
+
+          <a
+            class="button button--secondary"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Wilde%202830%2C%20Mar%20del%20Plata"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-maps-link
+          >
+            Abrir en Maps
+          </a>
+
+          <a
+            class="button button--secondary"
+            href="https://www.instagram.com/elia.sdetailing"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-instagram-link
+          >
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe
+          title="Mapa de ELIAS DETAILING en Wilde 2830, Mar del Plata"
+          src="https://www.google.com/maps?q=Wilde%202830%2C%20Mar%20del%20Plata&amp;output=embed"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </div>
+
+      <nav class="footer-nav" aria-label="Enlaces del sitio">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+    <p>© <span data-current-year>2026</span> RC dev. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp. Link y mensaje general se completan en script.js. -->
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/5492233058867"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Abrir WhatsApp para reservar turno"
+    data-whatsapp-general
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="22" height="22">
+      <path
+        d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3Zm4.6 12.5c-.2.6-1.2 1.2-1.7 1.2-.5.1-1.1.1-3.5-.9-2.8-1.2-4.5-4-4.6-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2.1.4 0 .5l-.3.4-.3.4c-.1.1-.3.3-.1.5.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.
+        fill="currentColor"
+      ></path>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <noscript>
+    <p class="noscript">
+      El catálogo interactivo requiere JavaScript.
+      <a href="https://wa.me/5492233058867" target="_blank" rel="noopener noreferrer">
+        Consultar por WhatsApp
+      </a>
+    </p>
+  </noscript>
+</body>
+</html>
