@@ -12,10 +12,7 @@ WhatsApp; no existe reserva online ni backend.
 
 ## Demo
 
-**Sitio publicado en GitHub Pages:** [Probar sitio web](URL_GITHUB_PAGES_AQUI)
-
-> Reemplazar `URL_GITHUB_PAGES_AQUI` con la URL real cuando el sitio esté
-> publicado en GitHub Pages.
+**Sitio publicado en GitHub Pages:** [Probar sitio web](https://rosma222.github.io/EliasDetailing/)
 
 ---
 
@@ -78,55 +75,6 @@ Bootstrap, jQuery ni Sass.
 ├── AGENTS.md           # Reglas y convenciones del proyecto
 └── README.md
 ```
-
----
-
-## Ejecutar localmente
-
-```bash
-git clone https://github.com/Rosma222/EliasDetailing.git
-cd EliasDetailing
-```
-
-Abrir `index.html` en el navegador. No hay que instalar dependencias ni ejecutar
-un build.
-
-Opcionalmente, se puede servir la raíz con cualquier servidor HTTP estático.
-El sitio funciona como archivos estáticos; el catálogo interactivo requiere
-JavaScript.
-
----
-
-## Publicar demo en GitHub Pages
-
-1. En GitHub, ir a **Settings → Pages**.
-2. En **Build and deployment**, elegir **Deploy from a branch**.
-3. Seleccionar la rama `main`.
-4. Seleccionar la carpeta **`/ (root)`**.
-5. Guardar y esperar a que GitHub Pages publique el sitio.
-6. Reemplazar `URL_GITHUB_PAGES_AQUI`, en la sección **Demo**, por la URL real.
-
-No se requiere build command ni paso de compilación. La URL definitiva queda
-pendiente hasta que el sitio esté publicado.
-
-**Nota:** `_headers` no configura cabeceras HTTP en GitHub Pages. Sirve cuando
-el sitio se despliega en Cloudflare Pages. La demo en GitHub Pages puede
-funcionar como sitio estático, pero no recibirá las cabeceras definidas en ese
-archivo.
-
----
-
-## Desplegar en Cloudflare Pages
-
-1. Conectar el repositorio de GitHub.
-2. Usar `main` como rama de producción.
-3. **Build command:** dejar vacío.
-4. **Output directory:** publicar la raíz del repositorio.
-5. No instalar dependencias ni ejecutar scripts de compilación.
-
-El archivo `_headers`, ubicado en la raíz de salida, será aplicado por
-Cloudflare Pages. Verificar en el despliegue real la CSP, el mapa integrado y
-los enlaces externos antes de publicar.
 
 ---
 
